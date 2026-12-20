@@ -1,6 +1,6 @@
 [English](README.md) · 日本語
 
-研究者向けウェブサイトを作るためのGitHub Pagesテンプレートです。[Stuart Geiger](https://github.com/staeiou) が [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) をフォークし、その後フォーク関係を解除しました。元のテーマは © 2016 Michael Rose で、MITライセンスで公開されています。[ライセンス](LICENSE.md)
+研究者向けウェブサイトを作るためのGitHub Pagesテンプレートです。[Stuart Geiger](https://github.com/staeiou) が [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) をフォークし、その後フォーク関係を解除しました。元のテーマは © 2016 Michael Rose で、MITライセンスで公開されています。[ライセンス](LICENSE)
 
 上流のテンプレートでは主な不具合が修正されています。テンプレートやテーマを改善したい場合は、Issueやプルリクエストを利用できます。
 
