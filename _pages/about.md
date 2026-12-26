@@ -22,6 +22,10 @@ redirect_from:
   <ul class="updates-list">
     <li>
       <span class="update-date">2026/12</span>
+      <span>Released <a href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">MergerTreeInfoLimit</a>: Conditional Tree-GNN mapping the information limits of galaxy observables in reconstructing baryonic merger trees in IllustrisTNG.</span>
+    </li>
+    <li>
+      <span class="update-date">2026/12</span>
       <span>Released <a href="https://github.com/iwasakida/SatelliteQuenchingSurvival" target="_blank" rel="noopener noreferrer">Satellite Quenching Survival</a>: survival analysis and competing-risks estimation of satellite galaxy quenching hazards in IllustrisTNG and DESI DR1.</span>
     </li>
     <li>
@@ -59,6 +63,10 @@ redirect_from:
   <h2>更新情報</h2>
 
   <ul class="updates-list">
+    <li>
+      <span class="update-date">2026/12</span>
+      <span><a href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">MergerTreeInfoLimit</a> を公開：条件付き Tree-GNN によるバリオン付き銀河合体ツリーの生成と観測量の情報限界の定量化（IllustrisTNG）。</span>
+    </li>
     <li>
       <span class="update-date">2026/12</span>
       <span><a href="https://github.com/iwasakida/SatelliteQuenchingSurvival" target="_blank" rel="noopener noreferrer">Satellite Quenching Survival</a> を公開：IllustrisTNG と DESI DR1 を用いた衛星銀河クエンチングの生存時間解析・競合リスク推定。</span>

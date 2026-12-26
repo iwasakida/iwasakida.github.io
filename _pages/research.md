@@ -2,83 +2,285 @@
 layout: page
 permalink: /research/
 title: "Research"
+title_ja: "研究"
+lang_toggle: true
 redirect_from:
   - /publications/
   - /publications.html
 ---
 
-My astrophysics research applies machine learning and statistical modeling to galaxy spectra, imaging, and cosmological simulations.
+<div data-lang="en">
+  <p>My astrophysics research applies machine learning and statistical modeling to galaxy spectra, imaging, and cosmological simulations. Each repository includes a direct manuscript PDF, reproducible code, and bilingual documentation.</p>
 
-## Recent Manuscripts & Drafts (2026)
+  <h2>Recent Manuscripts &amp; Drafts (2026)</h2>
 
-<ul class="entry-list">
-  <li>
-    <p class="entry-title">Satellite Quenching Survival</p>
-    <p class="entry-desc">Survival analysis and competing-risks estimation of satellite galaxy quenching hazard functions in IllustrisTNG (TNG100-1 and TNG300-1) with observational validation on the DESI DR1 BGS group catalog. Shows a delayed-then-rapid hazard profile dominated by non-merger environmental quenching (98.2%), with non-proportional discrete-hazard models outperforming Cox proportional hazards.</p>
-    <div class="entry-links">
-      <a class="btn-link" href="https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
-      <a class="btn-link" href="https://github.com/iwasakida/SatelliteQuenchingSurvival" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-  </li>
+  <ul class="entry-list">
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/merger_tree_info_limit.png' | relative_url }}" alt="Information limit curves L0-L4 across lookback time" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">Mapping the Information Limits of Galaxy Observables in Reconstructing Baryonic Merger Trees with Conditional Tree-GNNs</p>
+        <ul class="entry-highlights">
+          <li><strong>Data:</strong> 9,858 IllustrisTNG TNG100-1 galaxies (<em>z</em> ∈ {0, 0.5, 1}) with 7 Gyr pruned baryonic merger trees (triple leak-free split; 1,438 test) + 480 TNG300-1 galaxies (zero-shot).</li>
+          <li><strong>Method:</strong> Autoregressive Conditional Tree-GNN (FiLM + MDN) generating calibrated posterior tree ensembles across five nested observable tiers (L0–L4).</li>
+          <li><strong>Key Findings:</strong> Stellar population/structure (L2) boosts mass-assembly skill 2.3× (0.489); environment (L3) breaks long-timescale gas-stripping degeneracy; kinematics (L4) achieves top Major-merger AUROC (0.883 at 0–1 Gyr) with 79–84% 80% CI coverage.</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+        </div>
+      </div>
+    </li>
 
-  <li>
-    <p class="entry-title">Beyond the Hubble Sequence: Shared and Private Multimodal Representations of 273,000 DESI DR1 BGS and Legacy Surveys DR9 Galaxies</p>
-    <p class="entry-desc">Factorizes optical spectroscopy and <em>grz</em> imaging into shared (4D), image-private (4D), and spectrum-private (4D) latent coordinates across 273,000 galaxies. Demonstrates high-accuracy image-only transfer to spectroscopic shared coordinates (R² = 0.933) and a continuous galaxy manifold.</p>
-    <div class="entry-links">
-      <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
-      <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-  </li>
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/satellite_quenching_survival.png' | relative_url }}" alt="Satellite star-forming survival curves and smoothed quenching hazard functions" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">Estimating the Quenching Hazard Function of Satellite Galaxies via Survival Analysis and Competing Risks</p>
+        <ul class="entry-highlights">
+          <li><strong>Data:</strong> 7,826 TNG100-1 satellites (6,853 at-risk; FoF-stratified split), 32,163 DESI DR1 BGS observed satellites, 1,550 TNG300-1 zero-shot satellites, and 1,974 <em>z</em> = 0.5 → 0 forward-tracked satellites.</li>
+          <li><strong>Method:</strong> Kernel-smoothed hazard, Aalen–Johansen competing risks (environment vs. mergers), and non-proportional <code>Discrete-Hazard-HGB</code> across 3D infall to projected phase space (PPS).</li>
+          <li><strong>Key Findings:</strong> Robust delayed-then-rapid hazard (3.66× rise; 98.2% non-merger environmental); C-index 0.836 (vs. Cox-PH 0.811); 3D-to-PPS projection loses only −0.002 C-index; strong DESI agreement within <em>R</em><sub>200</sub> (<em>r</em> = 0.942).</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/SatelliteQuenchingSurvival" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+        </div>
+      </div>
+    </li>
 
-  <li>
-    <p class="entry-title">Growing Self-Organizing Maps of DESI DR1 Galaxy Spectra</p>
-    <p class="entry-desc">Trains a 59-node Growing SOM on 246,822 DESI DR1 BGS rest-frame spectra and projects 307,276 galaxies, improving topographic error (43.84% to 37.02%) and stellar-mass readout MAE (0.369 to 0.338 dex) while mapping physical and spectral gradients.</p>
-    <div class="entry-links">
-      <a class="btn-link" href="https://github.com/iwasakida/DESI-Growing-SOM/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
-      <a class="btn-link" href="https://github.com/iwasakida/DESI-Growing-SOM" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-  </li>
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/galaxy_physical_taxonomy.png' | relative_url }}" alt="Bidirectional real-galaxy atlas pairing Legacy Surveys DR9 cutouts with DESI spectra" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">Beyond the Hubble Sequence: Shared and Private Multimodal Representations of 273,000 DESI DR1 BGS and Legacy Surveys DR9 Galaxies</p>
+        <ul class="entry-highlights">
+          <li><strong>Data:</strong> 273,200 paired DESI DR1 BGS spectra and DR9 <em>grz</em> linear cutouts (sky-disjoint HEALPix split; 929 frozen test) + 149 external MaNGA DR17 IFU galaxies.</li>
+          <li><strong>Method:</strong> Physics-informed 12D <code>SharedPrivateNetV2</code> factorizing shared (4D), image-private (4D), and spectrum-private (4D) continuous coordinates without hyperspherical norm collapse.</li>
+          <li><strong>Key Findings:</strong> Beats 44D concatenation on age, sSFR, dust, and <em>D</em><sub>n</sub>4000; 47.2%/47.0% test Recall@10; image-only transfer to spectra reaches <em>R</em>² = 0.933; continuous manifold (2NN dim 8.22) with clean morphological disentanglement.</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+        </div>
+      </div>
+    </li>
 
-  <li>
-    <p class="entry-title">Compact Latent Representations of DESI DR1 Galaxy Spectra</p>
-    <p class="entry-desc">Variational autoencoder framework for 307,276 DESI DR1 BGS spectra and SDSS nearby galaxies, studying latent dimensionality, spectral reconstruction, and physical interpretability.</p>
-    <div class="entry-links">
-      <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-  </li>
-</ul>
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/DESI-Growing-SOM/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/desi_growing_som.png' | relative_url }}" alt="Growing SOM node-level stellar mass, SFR, and sSFR maps for 307,276 DESI galaxies" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">Growing Self-Organizing Maps of DESI DR1 Galaxy Spectra: Training-Set Size and the Physical Structure of the Map</p>
+        <ul class="entry-highlights">
+          <li><strong>Data:</strong> 307,276 DESI DR1 BGS rest-frame spectra (4,096 bins; sky-disjoint split: 246,822 train / 29,830 val / 30,624 test) matched to FastSpecFit v4.0.</li>
+          <li><strong>Method:</strong> Mask-aware Growing SOM comparing 1,200-galaxy pilots against a full 246,822-galaxy mini-batch fit (59 nodes) with validation-calibrated test readout.</li>
+          <li><strong>Key Findings:</strong> Reduces test topographic error from 43.84% to 37.02% and stellar-mass MAE from 0.369 to 0.338 dex while mapping continuous stellar-population and emission-line gradients.</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/DESI-Growing-SOM/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/DESI-Growing-SOM" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/DESI-Growing-SOM/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+        </div>
+      </div>
+    </li>
 
-## Workshop Paper
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxySpectra-VAE/blob/research/desi-vae-figures/manuscript/desi-galaxy-manifold/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/galaxy_spectra_vae.png' | relative_url }}" alt="Median D_n(4000), H-alpha+[N II] EW, and [O III] 5007 EW maps on PC1-PC2 of the 6D DESI VAE" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">A Six-Dimensional Representation of Nearby Galaxy Spectra with DESI DR1</p>
+        <ul class="entry-highlights">
+          <li><strong>Data:</strong> 307,276 DESI DR1 BGS rest-frame spectra (balanced Bright/Faint; 246,822 train / 29,830 val / 30,624 test across disjoint HEALPix blocks).</li>
+          <li><strong>Method:</strong> Noise- and mask-aware 1D convolutional VAE (<em>d</em> = 3, 4, 6, 8, 16), importance-sampled log predictive density (LPD) selection, grouped wavelength-band SHAP, and noise-injection tests.</li>
+          <li><strong>Key Findings:</strong> Six coordinates meet the 0.005 nat/bin LPD tolerance (test deficit 0.00024 nat/bin vs. 16D), with reproducible physical axes (cross-seed ρ = 0.55–0.96) and localized [O III]/[O II] SHAP responses.</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE/blob/research/desi-vae-figures/manuscript/desi-galaxy-manifold/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE/tree/research/desi-vae-figures" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE/blob/research/desi-vae-figures/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+        </div>
+      </div>
+    </li>
+  </ul>
 
-<ul class="entry-list">
-  <li>
-    <p class="entry-title">Extracting an Informative Latent Representation of High-Dimensional Galaxy Spectra</p>
-    <p class="entry-meta">Daiki Iwasaki, Suchetha Cooray, Tsutomu T. Takeuchi (2023)</p>
-    <p class="entry-desc">Applies variational autoencoders and SHAP interpretability to ~320,000 SDSS nearby galaxy spectra, showing that four latent variables capture key physical properties and spectral features.</p>
-    <div class="entry-links">
-      <a class="btn-link" href="https://arxiv.org/abs/2311.17414" target="_blank" rel="noopener noreferrer">arXiv</a>
-      <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-  </li>
-</ul>
+  <h2>Workshop Paper</h2>
 
-## Thesis & Other Code
+  <ul class="entry-list">
+    <li>
+      <p class="entry-title">Extracting an Informative Latent Representation of High-Dimensional Galaxy Spectra</p>
+      <p class="entry-meta">Daiki Iwasaki, Suchetha Cooray, Tsutomu T. Takeuchi (2023)</p>
+      <p class="entry-desc">Applies variational autoencoders and SHAP interpretability to ~320,000 SDSS nearby galaxy spectra, showing that four latent variables capture key physical properties and spectral features.</p>
+      <div class="entry-links">
+        <a class="btn-link" href="https://arxiv.org/abs/2311.17414" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </li>
+  </ul>
 
-<ul class="entry-list">
-  <li>
-    <p class="entry-title">Master's Thesis (Nagoya University, 2024)</p>
-    <p class="entry-desc">LaTeX source and figures studying how learned representations of galaxy spectra and images relate to physical properties.</p>
-    <div class="entry-links">
-      <a class="btn-link" href="https://github.com/iwasakida/Master-Thesis" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-  </li>
+  <h2>Thesis &amp; Other Code</h2>
 
-  <li>
-    <p class="entry-title">Diffusion Models for Galaxy Data</p>
-    <p class="entry-desc">Unconditional 1D and 2D U-Net diffusion model implementations for galaxy spectra and galaxy images.</p>
-    <div class="entry-links">
-      <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-Diffusion-Model" target="_blank" rel="noopener noreferrer">Spectra</a>
-      <a class="btn-link" href="https://github.com/iwasakida/GalaxyImage-Diffusion-Model" target="_blank" rel="noopener noreferrer">Images</a>
-    </div>
-  </li>
-</ul>
+  <ul class="entry-list">
+    <li>
+      <p class="entry-title">Master's Thesis (Nagoya University, 2024)</p>
+      <p class="entry-desc">LaTeX source and figures studying how learned representations of galaxy spectra and images relate to physical properties.</p>
+      <div class="entry-links">
+        <a class="btn-link" href="https://github.com/iwasakida/Master-Thesis" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </li>
+
+    <li>
+      <p class="entry-title">Diffusion Models for Galaxy Data</p>
+      <p class="entry-desc">Unconditional 1D and 2D U-Net diffusion model implementations for galaxy spectra and galaxy images.</p>
+      <div class="entry-links">
+        <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-Diffusion-Model" target="_blank" rel="noopener noreferrer">Spectra</a>
+        <a class="btn-link" href="https://github.com/iwasakida/GalaxyImage-Diffusion-Model" target="_blank" rel="noopener noreferrer">Images</a>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<div data-lang="ja" hidden>
+  <p>銀河の分光・撮像観測データおよび宇宙論的シミュレーションに機械学習・統計モデリングを適用した研究をまとめています。各リポジトリから論文 PDF・再現コード・日英 README に直接アクセスできます。</p>
+
+  <h2>近年の論文・草稿 (2026)</h2>
+
+  <ul class="entry-list">
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/merger_tree_info_limit.png' | relative_url }}" alt="観測量5階層 L0-L4 による過去7 Gyr の物理履歴復元スキル曲線" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">条件付き Tree-GNN によるバリオン付き銀河合体ツリーの生成と「観測量の情報限界」の可視化</p>
+        <ul class="entry-highlights">
+          <li><strong>使用データ：</strong>IllustrisTNG TNG100-1 の 9,858 銀河（z = 0, 0.5, 1）と過去 7 Gyr バリオン合体ツリー（3重リーク防止分割・テスト 1,438）＋ TNG300-1 480 銀河（ゼロショット検証）。</li>
+          <li><strong>手法：</strong>自己回帰型 Conditional Tree-GNN（FiLM + MDN）により観測量 5 階層（L0〜L4）ごとの合体ツリー事後分布を生成・比較。</li>
+          <li><strong>主な成果：</strong>星種族・構造（L2）で質量成長史スキルが 2.3 倍（0.489）、環境（L3）で長期ガス剥離縮退を解消、運動学（L4）で Major 合体 AUROC 0.883（0–1 Gyr）と 80% 信用区間カバレッジ 79–84% を達成。</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">論文 PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </li>
+
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/satellite_quenching_survival.png' | relative_url }}" alt="親ハロー質量別・恒星質量別の衛星銀河星形成生存曲線とクエンチング・ハザード関数" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">生存時間解析と競合リスクによる衛星銀河クエンチング・ハザード関数の推定と投影位相空間の復元限界</p>
+        <ul class="entry-highlights">
+          <li><strong>使用データ：</strong>TNG100-1 衛星 7,826 銀河（落下時星形成 6,853、FoF 群層化分割）、DESI DR1 BGS 実観測衛星 32,163 天体、TNG300-1 外部 1,550 衛星、z=0.5→0 前方追跡 1,974 衛星。</li>
+          <li><strong>手法：</strong>カーネル平滑化ハザード、Aalen–Johansen 競合リスク（環境 vs 合体）、非比例 <code>Discrete-Hazard-HGB</code> を 3D 落下物理から投影位相空間（PPS）まで評価。</li>
+          <li><strong>主な成果：</strong>遅延→急上昇型ハザード（3.66 倍上昇・非合体環境主導 98.2%）、C-index 0.836（Cox-PH 0.811）、3D→PPS 射影損失は −0.002 と極小、ビリアル半径内で DESI と強く一致（r = 0.942）。</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">論文 PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/SatelliteQuenchingSurvival" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </li>
+
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/galaxy_physical_taxonomy.png' | relative_url }}" alt="Legacy Surveys DR9 画像と DESI DR1 スペクトルの双方向実銀河アトラス" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">ハッブル系列を超えて：27.3 万天体の DESI DR1 BGS 分光と Legacy Surveys DR9 画像の共有・固有マルチモーダル表現</p>
+        <ul class="entry-highlights">
+          <li><strong>使用データ：</strong>DESI DR1 BGS 分光 × DR9 <em>grz</em> 線形画像 273,200 銀河（空域非重複 HEALPix 分割・凍結テスト 929）＋外部 MaNGA DR17 IFU 149 銀河。</li>
+          <li><strong>手法：</strong>共有（4D）・画像固有（4D）・分光固有（4D）の無制約連続座標へ分解する <code>SharedPrivateNetV2</code> を構築。</li>
+          <li><strong>主な成果：</strong>12 次元表現が 44 次元単純連結を年齢・sSFR・ダスト・D<sub>n</sub>4000 で有意に上回り、凍結テスト Recall@10 47.2%/47.0%、画像単独から分光共有座標への転移 R² = 0.933、連続多様体（固有次元 8.22）と形態分離を実証。</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">論文 PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </li>
+
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/DESI-Growing-SOM/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/desi_growing_som.png' | relative_url }}" alt="DESI DR1 30.7万銀河の Growing SOM ノード別恒星質量・SFR・sSFR マップ" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">DESI DR1 銀河スペクトルの Growing Self-Organizing Map：学習データ規模とマップの物理構造</p>
+        <ul class="entry-highlights">
+          <li><strong>使用データ：</strong>DESI DR1 BGS 静止系スペクトル 307,276 銀河（4,096 ビン、空域分割：学習 246,822 / 検証 29,830 / テスト 30,624）＋ FastSpecFit v4.0。</li>
+          <li><strong>手法：</strong>マスク対応 Growing SOM により 1,200 銀河試行版と全 246,822 銀河ミニバッチ学習（59 ノード）を同一テスト分割で比較。</li>
+          <li><strong>主な成果：</strong>テストのトポロジー誤差を 43.84% → 37.02%、恒星質量読み出し MAE を 0.369 → 0.338 dex へ改善し、星種族・輝線の連続勾配を可視化。</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/DESI-Growing-SOM/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">論文 PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/DESI-Growing-SOM/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/DESI-Growing-SOM" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </li>
+
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxySpectra-VAE/blob/research/desi-vae-figures/manuscript/desi-galaxy-manifold/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/galaxy_spectra_vae.png' | relative_url }}" alt="6次元 DESI 分光 VAE の PC1-PC2 平面における D_n(4000)・Hα・[O III] 中央値マップ" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">DESI DR1 近傍銀河スペクトルの 6 次元潜在表現と物理的解釈</p>
+        <ul class="entry-highlights">
+          <li><strong>使用データ：</strong>DESI DR1 BGS 静止系スペクトル 307,276 銀河（Bright/Faint 同数、空域非重複 HEALPix 分割）。</li>
+          <li><strong>手法：</strong>誤差・マスク対応 1D 畳み込み VAE（d = 3, 4, 6, 8, 16）、重要度サンプリングによる予測対数尤度（LPD）評価、波長帯別 SHAP、ノイズ注入試験。</li>
+          <li><strong>主な成果：</strong>6 次元で 0.005 nat/bin の LPD 許容幅を達成（16 次元比のテスト差 0.00024 nat/bin）、再現性のある物理軸（シード間 ρ = 0.55–0.96）と [O III]/[O II] 帯 SHAP 応答を確認。</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE/blob/research/desi-vae-figures/manuscript/desi-galaxy-manifold/manuscript.pdf" target="_blank" rel="noopener noreferrer">論文 PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE/blob/research/desi-vae-figures/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE/tree/research/desi-vae-figures" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </li>
+  </ul>
+
+  <h2>ワークショップ論文</h2>
+
+  <ul class="entry-list">
+    <li>
+      <p class="entry-title">Extracting an Informative Latent Representation of High-Dimensional Galaxy Spectra</p>
+      <p class="entry-meta">Daiki Iwasaki, Suchetha Cooray, Tsutomu T. Takeuchi (2023)</p>
+      <p class="entry-desc">SDSS 近傍銀河スペクトル約 32 万本に VAE と SHAP を適用し、4 次元潜在表現が主要物理量と波長特徴を捉えることを示したワークショップ論文。</p>
+      <div class="entry-links">
+        <a class="btn-link" href="https://arxiv.org/abs/2311.17414" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-VAE" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </li>
+  </ul>
+
+  <h2>修士論文・その他のコード</h2>
+
+  <ul class="entry-list">
+    <li>
+      <p class="entry-title">修士論文（名古屋大学、2024）</p>
+      <p class="entry-desc">銀河スペクトルおよび銀河画像の潜在表現と物理量の関係をまとめた修士論文の LaTeX ソースと図版。</p>
+      <div class="entry-links">
+        <a class="btn-link" href="https://github.com/iwasakida/Master-Thesis" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </li>
+
+    <li>
+      <p class="entry-title">銀河データ向け拡散モデル</p>
+      <p class="entry-desc">銀河スペクトル（1D U-Net）および銀河画像（2D U-Net）の無条件拡散モデル実装。</p>
+      <div class="entry-links">
+        <a class="btn-link" href="https://github.com/iwasakida/GalaxySpectra-Diffusion-Model" target="_blank" rel="noopener noreferrer">スペクトル</a>
+        <a class="btn-link" href="https://github.com/iwasakida/GalaxyImage-Diffusion-Model" target="_blank" rel="noopener noreferrer">画像</a>
+      </div>
+    </li>
+  </ul>
+</div>
