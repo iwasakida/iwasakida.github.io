@@ -52,7 +52,7 @@ redirect_from:
 
   <p>東京でデロイト トーマツ ファイナンシャルアドバイザリーのデータサイエンティストとして、機械学習・数理最適化・業務自動化を用いた財務およびビジネス課題の解決に取り組んでいます。以前は有限責任監査法人トーマツの Audit Analytics にて、異常検知モデルの構築、監査業務（ISA 600 対応を含む）の自動化、大手企業データや政府統計の分析に従事しました。</p>
 
-  <p>本業の合間には、AI や機械学習を使って銀河のスペクトル・画像やシミュレーションのデータを調べてみたり、ブラウザで使える将棋解析アプリ（<a href="/projects/#shogi-analyzer">Shogi Analyzer</a>）やふたり用の家計簿アプリ（<a href="/projects/#futari-kakeibo">Futari Kakeibo</a>）を作ったりしています。公開しているアプリや研究のコード・資料は、よければ自由に使ってみてください。</p>
+  <p>本業の合間には、AI や機械学習を使って銀河のスペクトル・画像やシミュレーションのデータを用いて研究をしてみたり、ブラウザで使える将棋解析アプリ（<a href="/projects/#shogi-analyzer">Shogi Analyzer</a>）やふたり用の家計簿アプリ（<a href="/projects/#futari-kakeibo">Futari Kakeibo</a>）を作ったりしています。公開しているアプリや研究のコード・資料は、よければ自由に使ってみてください。</p>
 
   <p>2024 年に<a href="https://www.nagoya-u.ac.jp/" target="_blank" rel="noopener noreferrer">名古屋大学</a>大学院理学研究科（銀河進化研究室）で修士（理学）、2022 年に<a href="https://www.kumamoto-u.ac.jp/" target="_blank" rel="noopener noreferrer">熊本大学</a>理学部で学士（理学）を取得しました。経歴は <a href="https://www.linkedin.com/in/daiki-iwasaki-76a332255/" target="_blank" rel="noopener noreferrer">LinkedIn</a>、コードは <a href="https://github.com/iwasakida" target="_blank" rel="noopener noreferrer">GitHub</a> にまとめています。</p>
 
