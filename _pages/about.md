@@ -8,9 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-<p class="lead">Data Scientist at Deloitte Tohmatsu</p>
+<p class="lead">Data Scientist at Deloitte Financial Advisory</p>
 
-I work as a Data Scientist at Deloitte Tohmatsu in Tokyo, building statistical models and data-driven solutions for business problems.
+I work as a Data Scientist at Deloitte Financial Advisory in Tokyo, applying machine learning, mathematical optimization, and workflow automation to financial and business problems. Previously, in Audit Analytics at Deloitte Touche Tohmatsu LLC, I built anomaly detection models, automated audit workflows (including ISA 600 compliance), and analyzed large-scale corporate and government survey data.
 
 Alongside my industry work, I conduct astrophysics research using machine learning to study galaxy evolution. My research focuses on compact representations of galaxy spectra and images from large surveys (SDSS, DESI DR1, Legacy Surveys DR9) and survival analysis of satellite galaxy quenching (IllustrisTNG and DESI), connecting learned representations to physical properties such as stellar mass, star formation rate, and environment.
 
