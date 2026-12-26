@@ -2,8 +2,12 @@
 layout: default
 ---
 <article class="post">
-  <header class="post-header">
-    <h1 class="post-title">{{ site.title }}</h1>
+  <header class="post-header post-header-row">
+    <h1 class="post-title" data-title-en="{{ site.title }}" data-title-ja="岩崎 大希">{{ site.title }}</h1>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">English</button>
+      <button type="button" class="lang-btn" data-lang-btn="ja" aria-pressed="false">日本語</button>
+    </div>
   </header>
   <div class="post-content about-content">
     {% if page.profile_image %}
@@ -14,3 +18,47 @@ layout: default
     {{ content }}
   </div>
 </article>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll("[data-lang-btn]");
+    var blocks = document.querySelectorAll("[data-lang]");
+    var titleEl = document.querySelector(".post-title[data-title-en]");
+    if (!buttons.length || !blocks.length) return;
+
+    function setLang(lang, updateUrl) {
+      var target = lang === "ja" ? "ja" : "en";
+      document.documentElement.lang = target;
+      blocks.forEach(function (el) {
+        el.hidden = el.getAttribute("data-lang") !== target;
+      });
+      buttons.forEach(function (btn) {
+        var active = btn.getAttribute("data-lang-btn") === target;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      if (titleEl) {
+        titleEl.textContent = target === "ja"
+          ? titleEl.getAttribute("data-title-ja")
+          : titleEl.getAttribute("data-title-en");
+      }
+      if (updateUrl && window.history && window.history.replaceState) {
+        var url = new URL(window.location.href);
+        if (target === "en") {
+          url.searchParams.delete("lang");
+        } else {
+          url.searchParams.set("lang", target);
+        }
+        window.history.replaceState(null, "", url.toString());
+      }
+    }
+
+    var params = new URLSearchParams(window.location.search);
+    setLang(params.get("lang") === "ja" ? "ja" : "en", false);
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setLang(btn.getAttribute("data-lang-btn"), true);
+      });
+    });
+  })();
+</script>
