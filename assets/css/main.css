@@ -1,0 +1,391 @@
+:root {
+  --bg: #ffffff;
+  --text: #1c1c1d;
+  --text-muted: #6e6e73;
+  --accent: #0076df;
+  --divider: rgba(0, 0, 0, 0.1);
+  --footer-bg: #1c1c1d;
+  --footer-text: #d8d8dc;
+  --surface-hover: rgba(0, 118, 223, 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1d;
+    --text: #e8e8e8;
+    --text-muted: #9a9aa0;
+    --accent: #3ea6cf;
+    --divider: rgba(255, 255, 255, 0.12);
+    --footer-bg: #141415;
+    --footer-text: #a8a8ae;
+    --surface-hover: rgba(62, 166, 207, 0.1);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding-top: 56px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text);
+  background-color: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Header */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: var(--bg);
+  border-bottom: 1px solid var(--divider);
+}
+
+.navbar {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand {
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+}
+
+.nav-brand strong {
+  font-weight: 600;
+}
+
+.nav-brand:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.nav-social {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-social a {
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.15s ease;
+}
+
+.nav-social a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 400;
+  transition: color 0.15s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  padding: 6px;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: var(--text);
+  border-radius: 1px;
+}
+
+/* Main */
+.main-content {
+  flex: 1 0 auto;
+  padding-top: 40px;
+  padding-bottom: 64px;
+}
+
+.post-header {
+  margin-bottom: 24px;
+}
+
+.post-title {
+  margin: 0;
+  font-family: "Roboto Slab", "Roboto", Georgia, serif;
+  font-size: 2.15rem;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.post-content h2 {
+  clear: both;
+  margin: 2.25rem 0 0.9rem;
+  padding-bottom: 0.35rem;
+  font-family: "Roboto Slab", "Roboto", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  border-bottom: 1px solid var(--divider);
+}
+
+.post-content p {
+  margin: 0 0 1rem;
+}
+
+.lead {
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+/* Profile */
+.about-content::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.profile {
+  float: right;
+  width: 240px;
+  margin: 0 0 1.25rem 2rem;
+}
+
+.profile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Updates list (Home) */
+.updates-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.updates-list li {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 0.25rem 1.1rem;
+  align-items: baseline;
+}
+
+.update-date {
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+/* Research / Projects / Talks entries */
+.entry-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.entry-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.entry-meta {
+  margin: 0 0 0.4rem;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.entry-desc {
+  margin: 0 0 0.55rem;
+  font-size: 0.96rem;
+}
+
+.entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-link {
+  display: inline-block;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  padding: 2px 9px;
+  border: 1px solid var(--text);
+  border-radius: 3px;
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background-color: var(--surface-hover);
+  text-decoration: none;
+}
+
+/* Talks */
+.talks-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.talks-list li {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 0.2rem 1.1rem;
+  align-items: baseline;
+}
+
+.talk-date {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.talk-title {
+  font-weight: 500;
+}
+
+.talk-venue {
+  display: block;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+/* Footer */
+.site-footer {
+  flex-shrink: 0;
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
+  font-size: 0.82rem;
+  padding: 14px 0;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .main-content {
+    padding-top: 28px;
+  }
+
+  .post-title {
+    font-size: 1.75rem;
+  }
+
+  .profile {
+    float: none;
+    width: 180px;
+    margin: 0 0 1.25rem 0;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 56px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0;
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--divider);
+    padding: 8px 24px 12px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+    text-align: right;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 8px 0;
+  }
+
+  .updates-list li,
+  .talks-list li {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+}
