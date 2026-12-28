@@ -13,13 +13,17 @@ redirect_from:
 
   <p>I work as a Data Scientist at Deloitte Financial Advisory in Tokyo, applying machine learning, mathematical optimization, and workflow automation to financial and business problems. Previously, in Audit Analytics at Deloitte Touche Tohmatsu LLC, I built anomaly detection models, automated audit workflows (including ISA 600 compliance), and analyzed large-scale corporate and government survey data.</p>
 
-  <p>Outside of work, I enjoy exploring galaxy evolution with AI and machine learning—such as working with galaxy spectra, images, and simulations from public datasets like SDSS and DESI—as well as building everyday web apps like a browser-based shogi analyzer (<a href="/projects/#shogi-analyzer">Shogi Analyzer</a>) and a shared household budgeting app (<a href="/projects/#futari-kakeibo">Futari Kakeibo</a>). Feel free to use or try out any of the apps, code, and research materials I share here.</p>
+  <p>Outside of work, I enjoy exploring galaxy evolution with AI and machine learning—such as working with galaxy spectra, images, and simulations from public datasets like SDSS and DESI—as well as building interactive web apps like a 3D ring-hook claw machine physics &amp; RL simulator (<a href="/projects/#riglab">RIGLAB</a>), a browser-based shogi analyzer (<a href="/projects/#shogi-analyzer">Shogi Analyzer</a>), and a shared household budgeting app (<a href="/projects/#futari-kakeibo">Futari Kakeibo</a>). Feel free to use or try out any of the apps, code, and research materials I share here.</p>
 
   <p>Previously, I earned my M.S. in Science from <a href="https://en.nagoya-u.ac.jp/" target="_blank" rel="noopener noreferrer">Nagoya University</a> (2024, Laboratory of Galaxy Evolution) and my B.S. in Science from <a href="https://ewww.kumamoto-u.ac.jp/" target="_blank" rel="noopener noreferrer">Kumamoto University</a> (2022). You can find my background on <a href="https://www.linkedin.com/in/daiki-iwasaki-76a332255/" target="_blank" rel="noopener noreferrer">LinkedIn</a> and code on <a href="https://github.com/iwasakida" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
 
   <h2>Updates</h2>
 
   <ul class="updates-list">
+    <li>
+      <span class="update-date">2026/12</span>
+      <span>Released <a href="https://github.com/iwasakida/riglab" target="_blank" rel="noopener noreferrer">RIGLAB</a> (<a href="https://iwasakida.github.io/riglab/" target="_blank" rel="noopener noreferrer">Live Demo</a>): 180 Hz 3D physics simulator &amp; Universal SAC reinforcement learning lab for real-world ring-hook claw machines, with in-browser AI play and interactive strategy guides.</span>
+    </li>
     <li>
       <span class="update-date">2026/12</span>
       <span>Released <a href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">GalaxyFlow256</a>: 256×256 multi-band Conditional Latent Flow Matching for realistic Optical (SDSS/Legacy DR10) &amp; JWST NIRCam (CEERS) galaxy synthesis, integrated into the cosmic merger-tree visualization of <a href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">MergerTreeInfoLimit</a>.</span>
@@ -60,13 +64,17 @@ redirect_from:
 
   <p>東京でデロイト トーマツ ファイナンシャルアドバイザリーのデータサイエンティストとして、機械学習・数理最適化・業務自動化を用いた財務およびビジネス課題の解決に取り組んでいます。以前は有限責任監査法人トーマツの Audit Analytics にて、異常検知モデルの構築、監査業務（ISA 600 対応を含む）の自動化、大手企業データや政府統計の分析に従事しました。</p>
 
-  <p>本業の合間には、AI や機械学習を使って銀河のスペクトル・画像やシミュレーションのデータを用いて研究をしてみたり、ブラウザで使える将棋解析アプリ（<a href="/projects/#shogi-analyzer">Shogi Analyzer</a>）やふたり用の家計簿アプリ（<a href="/projects/#futari-kakeibo">Futari Kakeibo</a>）を作ったりしています。公開しているアプリや研究のコード・資料は、よければ自由に使ってみてください。</p>
+  <p>本業の合間には、AI や機械学習を使って銀河のスペクトル・画像やシミュレーションのデータを用いて研究をしてみたり、リング・フック型クレーンゲームの3D物理＆強化学習シミュレーター（<a href="/projects/#riglab">RIGLAB</a>）、ブラウザで使える将棋解析アプリ（<a href="/projects/#shogi-analyzer">Shogi Analyzer</a>）、ふたり用の家計簿アプリ（<a href="/projects/#futari-kakeibo">Futari Kakeibo</a>）を作ったりしています。公開しているアプリや研究のコード・資料は、よければ自由に使ってみてください。</p>
 
   <p>2024 年に<a href="https://www.nagoya-u.ac.jp/" target="_blank" rel="noopener noreferrer">名古屋大学</a>大学院理学研究科（銀河進化研究室）で修士（理学）、2022 年に<a href="https://www.kumamoto-u.ac.jp/" target="_blank" rel="noopener noreferrer">熊本大学</a>理学部で学士（理学）を取得しました。経歴は <a href="https://www.linkedin.com/in/daiki-iwasaki-76a332255/" target="_blank" rel="noopener noreferrer">LinkedIn</a>、コードは <a href="https://github.com/iwasakida" target="_blank" rel="noopener noreferrer">GitHub</a> にまとめています。</p>
 
   <h2>更新情報</h2>
 
   <ul class="updates-list">
+    <li>
+      <span class="update-date">2026/12</span>
+      <span><a href="https://github.com/iwasakida/riglab" target="_blank" rel="noopener noreferrer">RIGLAB</a>（<a href="https://iwasakida.github.io/riglab/" target="_blank" rel="noopener noreferrer">デモ</a>）を公開：実機準拠の 180 Hz 3D 物理＆汎用 SAC 強化学習によるリング・フック型クレーンゲームシミュレーターと攻略法則ガイド。</span>
+    </li>
     <li>
       <span class="update-date">2026/12</span>
       <span><a href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">GalaxyFlow256</a> を公開：物理量・赤方偏移・バンド（可視光 SDSS/DR10 ＆ JWST NIRCam CEERS）条件付き 256×256 銀河生成モデル。<a href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">MergerTreeInfoLimit</a> の合体ツリー可視化にも統合。</span>
