@@ -22,6 +22,10 @@ redirect_from:
   <ul class="updates-list">
     <li>
       <span class="update-date">2026/12</span>
+      <span>Released <a href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">GalaxyFlow256</a>: 256×256 multi-band Conditional Latent Flow Matching for realistic Optical (SDSS/Legacy DR10) &amp; JWST NIRCam (CEERS) galaxy synthesis, integrated into the cosmic merger-tree visualization of <a href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">MergerTreeInfoLimit</a>.</span>
+    </li>
+    <li>
+      <span class="update-date">2026/12</span>
       <span>Released <a href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">MergerTreeInfoLimit</a>: Conditional Tree-GNN mapping the information limits of galaxy observables in reconstructing baryonic merger trees in IllustrisTNG.</span>
     </li>
     <li>
@@ -63,6 +67,10 @@ redirect_from:
   <h2>更新情報</h2>
 
   <ul class="updates-list">
+    <li>
+      <span class="update-date">2026/12</span>
+      <span><a href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">GalaxyFlow256</a> を公開：物理量・赤方偏移・バンド（可視光 SDSS/DR10 ＆ JWST NIRCam CEERS）条件付き 256×256 銀河生成モデル。<a href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">MergerTreeInfoLimit</a> の合体ツリー可視化にも統合。</span>
+    </li>
     <li>
       <span class="update-date">2026/12</span>
       <span><a href="https://github.com/iwasakida/MergerTreeInfoLimit" target="_blank" rel="noopener noreferrer">MergerTreeInfoLimit</a> を公開：条件付き Tree-GNN によるバリオン付き銀河合体ツリーの生成と観測量の情報限界の定量化（IllustrisTNG）。</span>

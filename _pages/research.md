@@ -16,14 +16,33 @@ redirect_from:
 
   <ul class="entry-list">
     <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/galaxy_flow_256.png' | relative_url }}" alt="256x256 Conditional Latent Flow Matching galaxy generation grid across stellar mass and SFR" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">GalaxyFlow256: Multi-Band 256×256 Conditional Latent Flow Matching for Realistic Galaxy Synthesis (Optical &amp; JWST)</p>
+        <ul class="entry-highlights">
+          <li><strong>Data:</strong> 2,502 ultra-nearby SDSS DR17 + Legacy Survey DR10/DR9 galaxies (<em>R<sub>e</sub></em> ≥ 7.5″; MPA-JHU total <em>M</em><sub>★</sub>, SFR, <em>b/a</em>) + 2,400 dual-palette JWST NIRCam CEERS galaxies (<em>z</em> = 0.16–3.5; F115W/F150W/F277W &amp; F150W/F277W/F444W).</li>
+          <li><strong>Method:</strong> 256×256 Conditional Rectified Flow (<code>sd-vae-ft-mse</code> + 13M-param <code>LatentUNet32</code> with Heun CFG ODE sampler) conditioned on (<em>M</em><sub>★</sub>, SFR, sSFR, <em>b/a</em>, <em>z</em>, band mode).</li>
+          <li><strong>Key Findings:</strong> Synthesizes crisp grand-design spirals, barred disks, and ellipticals; enables cross-band Optical ↔ JWST-SW ↔ JWST-LW translation from a shared latent seed; powers the cosmic merger-tree visualization in <code>MergerTreeInfoLimit</code>.</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyFlow256/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyFlow256/blob/main/figures/fig_multiband_comparison_256.png" target="_blank" rel="noopener noreferrer">Optical vs JWST</a>
+        </div>
+      </div>
+    </li>
+
+    <li class="research-entry">
       <a class="research-thumb" href="https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
-        <img src="{{ '/images/research/merger_tree_info_limit.png' | relative_url }}" alt="Information limit curves L0-L4 across lookback time" loading="lazy">
+        <img src="{{ '/images/research/merger_tree_cosmic.png' | relative_url }}" alt="Cosmic merger tree visualized with Conditional Tree-GNN and 256x256 Latent Flow Matching" loading="lazy">
       </a>
       <div>
         <p class="entry-title">Mapping the Information Limits of Galaxy Observables in Reconstructing Baryonic Merger Trees with Conditional Tree-GNNs</p>
         <ul class="entry-highlights">
           <li><strong>Data:</strong> 9,858 IllustrisTNG TNG100-1 galaxies (<em>z</em> ∈ {0, 0.5, 1}) with 7 Gyr pruned baryonic merger trees (triple leak-free split; 1,438 test) + 480 TNG300-1 galaxies (zero-shot).</li>
-          <li><strong>Method:</strong> Autoregressive Conditional Tree-GNN (FiLM + MDN) generating calibrated posterior tree ensembles across five nested observable tiers (L0–L4).</li>
+          <li><strong>Method:</strong> Autoregressive Conditional Tree-GNN (FiLM + MDN) generating calibrated posterior tree ensembles across five nested observable tiers (L0–L4), paired with <code>GalaxyFlow256</code> for node-level 256×256 galaxy visualization.</li>
           <li><strong>Key Findings:</strong> Stellar population/structure (L2) boosts mass-assembly skill 2.3× (0.489); environment (L3) breaks long-timescale gas-stripping degeneracy; kinematics (L4) achieves top Major-merger AUROC (0.883 at 0–1 Gyr) with 79–84% 80% CI coverage.</li>
         </ul>
         <div class="entry-links">
@@ -154,14 +173,33 @@ redirect_from:
 
   <ul class="entry-list">
     <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/galaxy_flow_256.png' | relative_url }}" alt="星質量と星形成率を条件とした 256x256 条件付き生成銀河グリッド" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">GalaxyFlow256：物理量・赤方偏移・バンド条件付き 256×256 近傍＆JWST 銀河生成モデル</p>
+        <ul class="entry-highlights">
+          <li><strong>使用データ：</strong>超近傍 SDSS DR17 + Legacy Survey DR10/DR9 の 2,502 銀河（<em>R<sub>e</sub></em> ≥ 7.5″、MPA-JHU 総 <em>M</em><sub>★</sub>・SFR・<em>b/a</em>）＋ JWST NIRCam CEERS 2,400 銀河（<em>z</em> = 0.16–3.5、短波長 SW・長波長 LW の 2 パレット）。</li>
+          <li><strong>手法：</strong><code>sd-vae-ft-mse</code> 潜在空間上の 256×256 Conditional Rectified Flow（13M パラメータ <code>LatentUNet32</code> + Heun CFG ODE サンプラー）を (<em>M</em><sub>★</sub>, SFR, sSFR, <em>b/a</em>, <em>z</em>, バンド) で条件付け。</li>
+          <li><strong>主な成果：</strong>グランドデザイン渦巻・棒渦巻・楕円銀河を高精細に生成し、同一シードから Optical ↔ JWST-SW ↔ JWST-LW のバンド切替を実現。<code>MergerTreeInfoLimit</code> のコズミック・マージャーツリー可視化にも統合。</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyFlow256/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyFlow256/blob/main/figures/fig_multiband_comparison_256.png" target="_blank" rel="noopener noreferrer">Optical vs JWST 比較</a>
+        </div>
+      </div>
+    </li>
+
+    <li class="research-entry">
       <a class="research-thumb" href="https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
-        <img src="{{ '/images/research/merger_tree_info_limit.png' | relative_url }}" alt="観測量5階層 L0-L4 による過去7 Gyr の物理履歴復元スキル曲線" loading="lazy">
+        <img src="{{ '/images/research/merger_tree_cosmic.png' | relative_url }}" alt="Conditional Tree-GNN と 256x256 Latent Flow Matching によるコズミック・マージャーツリー可視化" loading="lazy">
       </a>
       <div>
         <p class="entry-title">条件付き Tree-GNN によるバリオン付き銀河合体ツリーの生成と「観測量の情報限界」の可視化</p>
         <ul class="entry-highlights">
           <li><strong>使用データ：</strong>IllustrisTNG TNG100-1 の 9,858 銀河（z = 0, 0.5, 1）と過去 7 Gyr バリオン合体ツリー（3重リーク防止分割・テスト 1,438）＋ TNG300-1 480 銀河（ゼロショット検証）。</li>
-          <li><strong>手法：</strong>自己回帰型 Conditional Tree-GNN（FiLM + MDN）により観測量 5 階層（L0〜L4）ごとの合体ツリー事後分布を生成・比較。</li>
+          <li><strong>手法：</strong>自己回帰型 Conditional Tree-GNN（FiLM + MDN）により観測量 5 階層（L0〜L4）ごとの合体ツリー事後分布を生成・比較し、<code>GalaxyFlow256</code> で各ノードを 256×256 銀河画像として可視化。</li>
           <li><strong>主な成果：</strong>星種族・構造（L2）で質量成長史スキルが 2.3 倍（0.489）、環境（L3）で長期ガス剥離縮退を解消、運動学（L4）で Major 合体 AUROC 0.883（0–1 Gyr）と 80% 信用区間カバレッジ 79–84% を達成。</li>
         </ul>
         <div class="entry-links">
