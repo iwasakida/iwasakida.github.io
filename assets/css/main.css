@@ -364,6 +364,28 @@ a:hover {
   border-radius: 2px;
 }
 
+.project-figure {
+  display: block;
+  margin: 0.75rem 0 0.85rem;
+  background-color: #ffffff;
+  border: 1px solid var(--divider);
+  border-radius: 6px;
+  padding: 6px;
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+.project-figure:hover {
+  border-color: var(--accent);
+}
+
+.project-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+
 .entry-highlights {
   margin: 0 0 0.65rem;
   padding-left: 1.15rem;
