@@ -9,9 +9,9 @@ redirect_from:
 ---
 
 <div data-lang="en">
-  <p class="lead">Data Scientist at Deloitte Financial Advisory</p>
+  <p class="lead">Data Scientist at Deloitte Tohmatsu LLC</p>
 
-  <p>I work as a Data Scientist at Deloitte Financial Advisory in Tokyo, applying machine learning, mathematical optimization, and workflow automation to financial and business problems. Previously, in Audit Analytics at Deloitte Touche Tohmatsu LLC, I built anomaly detection models, automated audit workflows (including ISA 600 compliance), and analyzed large-scale corporate and government survey data.</p>
+  <p>I work as a Data Scientist at Deloitte Tohmatsu LLC in Tokyo, applying machine learning, mathematical optimization, and workflow automation to financial and business problems. Previously, in Audit Analytics at Deloitte Touche Tohmatsu LLC, I built anomaly detection models, automated audit workflows (including ISA 600 compliance), and analyzed large-scale corporate and government survey data.</p>
 
   <p>Outside of work, I enjoy exploring galaxy evolution with AI and machine learning—such as working with galaxy spectra, images, and simulations from public datasets like SDSS and DESI—as well as building interactive web apps like a 3D ring-hook claw machine physics &amp; RL simulator (<a href="/projects/#riglab">RIGLAB</a>), a browser-based shogi analyzer (<a href="/projects/#shogi-analyzer">Shogi Analyzer</a>), and a shared household budgeting app (<a href="/projects/#futari-kakeibo">Futari Kakeibo</a>). Feel free to use or try out any of the apps, code, and research materials I share here.</p>
 
@@ -60,9 +60,9 @@ redirect_from:
 </div>
 
 <div data-lang="ja" hidden>
-  <p class="lead">デロイト トーマツ ファイナンシャルアドバイザリー データサイエンティスト</p>
+  <p class="lead">合同会社デロイト トーマツ データサイエンティスト</p>
 
-  <p>東京でデロイト トーマツ ファイナンシャルアドバイザリーのデータサイエンティストとして、機械学習・数理最適化・業務自動化を用いた財務およびビジネス課題の解決に取り組んでいます。以前は有限責任監査法人トーマツの Audit Analytics にて、異常検知モデルの構築、監査業務（ISA 600 対応を含む）の自動化、大手企業データや政府統計の分析に従事しました。</p>
+  <p>東京で合同会社デロイト トーマツのデータサイエンティストとして、機械学習・数理最適化・業務自動化を用いた財務およびビジネス課題の解決に取り組んでいます。以前は有限責任監査法人トーマツの Audit Analytics にて、異常検知モデルの構築、監査業務（ISA 600 対応を含む）の自動化、大手企業データや政府統計の分析に従事しました。</p>
 
   <p>本業の合間には、AI や機械学習を使って銀河のスペクトル・画像やシミュレーションのデータを用いて研究をしてみたり、リング・フック型クレーンゲームの3D物理＆強化学習シミュレーター（<a href="/projects/#riglab">RIGLAB</a>）、ブラウザで使える将棋解析アプリ（<a href="/projects/#shogi-analyzer">Shogi Analyzer</a>）、ふたり用の家計簿アプリ（<a href="/projects/#futari-kakeibo">Futari Kakeibo</a>）を作ったりしています。公開しているアプリや研究のコード・資料は、よければ自由に使ってみてください。</p>
 
