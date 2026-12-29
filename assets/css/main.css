@@ -364,22 +364,35 @@ a:hover {
   border-radius: 2px;
 }
 
-.project-figure {
+.project-entry {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 0.75rem 1.5rem;
+  align-items: start;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--divider);
+}
+
+.project-entry:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.project-thumb {
   display: block;
-  margin: 0.75rem 0 0.85rem;
   background-color: #ffffff;
   border: 1px solid var(--divider);
   border-radius: 6px;
-  padding: 6px;
+  padding: 4px;
   overflow: hidden;
   transition: border-color 0.15s ease;
 }
 
-.project-figure:hover {
+.project-thumb:hover {
   border-color: var(--accent);
 }
 
-.project-figure img {
+.project-thumb img {
   display: block;
   width: 100%;
   height: auto;
@@ -491,7 +504,8 @@ a:hover {
 
   .updates-list li,
   .talks-list li,
-  .research-entry {
+  .research-entry,
+  .project-entry {
     grid-template-columns: 1fr;
     gap: 0.5rem;
   }
