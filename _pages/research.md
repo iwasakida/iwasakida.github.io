@@ -16,6 +16,25 @@ redirect_from:
 
   <ul class="entry-list">
     <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/SFHBranchDivergence/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/sfh_branch_divergence.png' | relative_url }}" alt="Systematic divergence between archaeological (all-branch) SFH and main progenitor branch SFH across stellar mass and ex-situ fraction" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">How Much Does the Archaeological Star Formation History Diverge from a Galaxy's Main Progenitor Branch?</p>
+        <ul class="entry-highlights">
+          <li><strong>Data:</strong> Full <em>z</em> = 0 TNG100-1 population (12,188/12,200 galaxies, 7,244 FoF groups, log <em>M</em><sub>★</sub> ≥ 9.5; leak-free test 1,760), 422 3D stellar-particle cutouts, plus cross-simulation &amp; multi-<em>z</em> suites (TNG300-1: 996, CAMELS-SIMBA: 1,550, CAMELS-Astrid: 303, TNG100-1 <em>z</em> = 0.5/1.0: 800).</li>
+          <li><strong>Method:</strong> Exact BFS all-branch vs. MPB SFH extraction validated against particle ages (<em>r</em> = 0.989, MAE = 0.085 Gyr), five-tier (L0–L4) contamination alert classifiers &amp; CQR 80% prediction intervals, observational noise/2D projection tests, and 2D circular fiber-aperture analysis.</li>
+          <li><strong>Key Findings:</strong> |Δ<em>t</em><sub>50</sub>| &gt; 0.5 Gyr hits 19.5% overall, 40.6% at log <em>M</em><sub>★</sub> ≥ 11.0, and 65.9% at ≥ 11.5 (59.7% quenching shift); 34.9% (46.9% massive) of apparent archaeological rejuvenators are merger false positives while 69.6% of true events are missed; L4 achieves <em>W</em><sub>1</sub> &gt; 0.5 Gyr AUROC 0.828 (0.794 under obs. noise; 0.893 zero-shot on TNG300-1); 0.5 <em>R</em><sub>e</sub> fibers worsen MPB divergence due to inside-out core age gradients, with 2.0 <em>R</em><sub>e</sub> IFU as the sweet spot.</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/SFHBranchDivergence/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/SFHBranchDivergence" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/SFHBranchDivergence/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+        </div>
+      </div>
+    </li>
+
+    <li class="research-entry">
       <a class="research-thumb" href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">
         <img src="{{ '/images/research/galaxy_flow_256.png' | relative_url }}" alt="256x256 Conditional Latent Flow Matching galaxy generation grid across stellar mass and SFR" loading="lazy">
       </a>
@@ -172,6 +191,25 @@ redirect_from:
   <h2>近年の論文・草稿 (2026)</h2>
 
   <ul class="entry-list">
+    <li class="research-entry">
+      <a class="research-thumb" href="https://github.com/iwasakida/SFHBranchDivergence/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/sfh_branch_divergence.png' | relative_url }}" alt="恒星質量帯別・ex-situ 率別の考古学的 SFH と主枝 SFH の乖離および若返り汚染" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">観測的な「恒星年齢分布の SFH」と銀河本体の「主枝 SFH」はどれだけズレるか</p>
+        <ul class="entry-highlights">
+          <li><strong>使用データ：</strong>TNG100-1 <em>z</em> = 0 全母集団 12,188/12,200 銀河（7,244 FoF 群・凍結テスト 1,760）、3次元恒星粒子 422 銀河、TNG300-1（996）・CAMELS-SIMBA（1,550）・CAMELS-Astrid（303）・TNG100-1 <em>z</em> = 0.5/1.0（800）。</li>
+          <li><strong>手法：</strong>厳密 BFS による全合流枝合算 SFH と主枝 SFH を恒星粒子で妥当性検証（<em>r</em> = 0.989、MAE = 0.085 Gyr）し、観測量 5 階層（L0–L4）から乖離リスク警告・CQR 80% 予測区間を学習。観測誤差・2D 投影・ファイバー開口・異物理モデル・赤方偏移依存性を検証。</li>
+          <li><strong>主な成果：</strong>|Δ<em>t</em><sub>50</sub>| &gt; 0.5 Gyr が全体 19.5%・log <em>M</em><sub>★</sub> ≥ 11.0 で 40.6%・≥ 11.5 で 65.9%（クエンチング時刻ズレ 59.7%）。見かけの若返りの 34.9%（大質量 46.9%）が合体由来の偽陽性で、真の若返りの 69.6% が見逃される。L4 は <em>W</em><sub>1</sub> &gt; 0.5 Gyr で AUROC 0.828（観測ノイズ下 0.794、TNG300-1 ゼロショット 0.893）を達成し、0.5 <em>R</em><sub>e</sub> 中心開口は中心高齢化バイアスで逆に悪化（2.0 <em>R</em><sub>e</sub> が最適）することを実証。</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/SFHBranchDivergence/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">論文 PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/SFHBranchDivergence/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/SFHBranchDivergence" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </li>
+
     <li class="research-entry">
       <a class="research-thumb" href="https://github.com/iwasakida/GalaxyFlow256" target="_blank" rel="noopener noreferrer">
         <img src="{{ '/images/research/galaxy_flow_256.png' | relative_url }}" alt="星質量と星形成率を条件とした 256x256 条件付き生成銀河グリッド" loading="lazy">

@@ -22,6 +22,10 @@ redirect_from:
   <ul class="updates-list">
     <li>
       <span class="update-date">2026/12</span>
+      <span>Released <a href="https://github.com/iwasakida/SFHBranchDivergence" target="_blank" rel="noopener noreferrer">SFHBranchDivergence</a>: quantifying ex-situ contamination between archaeological (all-branch) and main-progenitor SFHs across 15,000+ IllustrisTNG &amp; CAMELS galaxies, with calibrated L0–L4 contamination warning models.</span>
+    </li>
+    <li>
+      <span class="update-date">2026/12</span>
       <span>Released <a href="https://github.com/iwasakida/riglab" target="_blank" rel="noopener noreferrer">RIGLAB</a> (<a href="https://iwasakida.github.io/riglab/" target="_blank" rel="noopener noreferrer">Live Demo</a>): 180 Hz 3D physics simulator &amp; Universal SAC reinforcement learning lab for real-world ring-hook claw machines, with in-browser AI play and interactive strategy guides.</span>
     </li>
     <li>
@@ -71,6 +75,10 @@ redirect_from:
   <h2>更新情報</h2>
 
   <ul class="updates-list">
+    <li>
+      <span class="update-date">2026/12</span>
+      <span><a href="https://github.com/iwasakida/SFHBranchDivergence" target="_blank" rel="noopener noreferrer">SFHBranchDivergence</a> を公開：IllustrisTNG・CAMELS の 1.5 万超の銀河で観測的 SFH（全合流枝）と主枝 SFH の系統ズレ・偽若返り率を定量化し、観測量からの事前警告モデルを構築。</span>
+    </li>
     <li>
       <span class="update-date">2026/12</span>
       <span><a href="https://github.com/iwasakida/riglab" target="_blank" rel="noopener noreferrer">RIGLAB</a>（<a href="https://iwasakida.github.io/riglab/" target="_blank" rel="noopener noreferrer">デモ</a>）を公開：実機準拠の 180 Hz 3D 物理＆汎用 SAC 強化学習によるリング・フック型クレーンゲームシミュレーターと攻略法則ガイド。</span>
