@@ -23,7 +23,7 @@ redirect_from:
         <p class="entry-title">GalaxyFlow256: Multi-Band 256×256 Conditional Latent Flow Matching for Realistic Galaxy Synthesis (Optical &amp; JWST)</p>
         <ul class="entry-highlights">
           <li><strong>Data:</strong> 4,509 crisp nearby Optical galaxies (SDSS DR17 + MaNGA DR17, 19,212 views) + 1,735 ultra-clean (SNR ≥ 30) 4-field JWST NIRCam galaxies across CEERS, GOODS-S, PRIMER-COSMOS, and PRIMER-UDS (<em>z</em> = 0.12–3.2, 23,752 SW/LW views).</li>
-          <li><strong>Method:</strong> 256×256 Conditional Rectified Flow (<code>sd-vae-ft-mse</code> + 23.1M-param <code>LatentUNet32</code>, <code>base_dim=128</code>, Heun CFG ODE sampler) conditioned on (<em>M</em><sub>★</sub>, SFR, sSFR, <em>b/a</em>, <em>z</em>, band mode).</li>
+          <li><strong>Method:</strong> <strong>Zero-VAE 256×256 Pixel-Space Flow Matching</strong> (lossless 4×4 <code>PixelUnshuffle</code> 22.3M U-Net, Simple Diffusion <code>shift=3.0</code>, Sobel edge loss) conditioned on 5D (<em>M</em><sub>★</sub>, SFR, sSFR, <em>b/a</em>, concentration <em>C</em> = <em>R</em><sub>90</sub>/<em>R</em><sub>50</sub>), plus 23.1M latent Optical &amp; experimental JWST multi-band variants.</li>
           <li><strong>Key Findings:</strong> Synthesizes crisp grand-design spirals, barred disks, and ellipticals; enables cross-band Optical ↔ JWST-SW ↔ JWST-LW translation from a shared latent seed; powers the cosmic merger-tree visualization in <code>MergerTreeInfoLimit</code>.</li>
         </ul>
         <div class="entry-links">
@@ -180,7 +180,7 @@ redirect_from:
         <p class="entry-title">GalaxyFlow256：物理量・赤方偏移・バンド条件付き 256×256 近傍＆JWST 銀河生成モデル</p>
         <ul class="entry-highlights">
           <li><strong>使用データ：</strong>近傍可視光 4,509 銀河（SDSS DR17 + MaNGA DR17、19,212 ビュー）＋ 4大ディープフィールド（CEERS・GOODS-S・PRIMER-COSMOS・PRIMER-UDS）の SNR ≥ 30 超クリーン JWST NIRCam 1,735 銀河（<em>z</em> = 0.12–3.2、SW/LW 計 23,752 ビュー）。</li>
-          <li><strong>手法：</strong><code>sd-vae-ft-mse</code> 潜在空間上の 256×256 Conditional Rectified Flow（23.1M パラメータ <code>LatentUNet32</code> + Heun CFG ODE サンプラー）を (<em>M</em><sub>★</sub>, SFR, sSFR, <em>b/a</em>, <em>z</em>, バンド) で条件付け。</li>
+          <li><strong>手法：</strong><strong>VAE 不使用の 256×256 ピクセル空間 Flow Matching</strong>（完全可逆 4×4 <code>PixelUnshuffle</code> 22.3M U-Net、Simple Diffusion <code>shift=3.0</code>、Sobel 鮮鋭化損失、5次元条件 <em>M</em><sub>★</sub>, SFR, sSFR, <em>b/a</em>, 集中度 <em>C</em> = <em>R</em><sub>90</sub>/<em>R</em><sub>50</sub>）に加え、23.1M 潜在空間 Optical 専用・JWST マルチバンド実験版を構築。</li>
           <li><strong>主な成果：</strong>グランドデザイン渦巻・棒渦巻・楕円銀河を高精細に生成し、同一シードから Optical ↔ JWST-SW ↔ JWST-LW のバンド切替を実現。<code>MergerTreeInfoLimit</code> のコズミック・マージャーツリー可視化にも統合。</li>
         </ul>
         <div class="entry-links">
