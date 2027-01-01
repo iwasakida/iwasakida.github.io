@@ -21,6 +21,10 @@ redirect_from:
 
   <ul class="updates-list">
     <li>
+      <span class="update-date">2027/01</span>
+      <span>Shared the <a href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">GalaxyUnmixing draft</a> on how image selection changes the link between stellar ages and recent major mergers in IllustrisTNG and MaNGA.</span>
+    </li>
+    <li>
       <span class="update-date">2026/12</span>
       <span>Released <a href="https://github.com/iwasakida/SFHBranchDivergence" target="_blank" rel="noopener noreferrer">SFHBranchDivergence</a>: quantifying ex-situ contamination between archaeological (all-branch) and main-progenitor SFHs across 15,000+ IllustrisTNG &amp; CAMELS galaxies, with calibrated L0–L4 contamination warning models.</span>
     </li>
@@ -75,6 +79,10 @@ redirect_from:
   <h2>更新情報</h2>
 
   <ul class="updates-list">
+    <li>
+      <span class="update-date">2027/01</span>
+      <span>銀河の合体履歴と画像判定の違いをIllustrisTNGとMaNGAで調べた<a href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">GalaxyUnmixingの論文草稿</a>を公開しました。</span>
+    </li>
     <li>
       <span class="update-date">2026/12</span>
       <span><a href="https://github.com/iwasakida/SFHBranchDivergence" target="_blank" rel="noopener noreferrer">SFHBranchDivergence</a> を公開：IllustrisTNG・CAMELS の 1.5 万超の銀河で観測的 SFH（全合流枝）と主枝 SFH の系統ズレ・偽若返り率を定量化し、観測量からの事前警告モデルを構築。</span>

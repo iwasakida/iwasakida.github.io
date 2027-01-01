@@ -12,9 +12,29 @@ redirect_from:
 <div data-lang="en">
   <p>My astrophysics research applies machine learning and statistical modeling to galaxy spectra, imaging, and cosmological simulations. Each repository includes a direct manuscript PDF, reproducible code, and bilingual documentation.</p>
 
-  <h2>Recent Manuscripts &amp; Drafts (2026)</h2>
+  <h2>Recent Manuscripts &amp; Drafts (2026–2027)</h2>
 
   <ul class="entry-list">
+    <li class="research-entry" id="galaxy-unmixing">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/galaxy_unmixing.png' | relative_url }}" alt="Recent major mergers account for 17.25% of image post-merger views and 4.24% of control views." loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">Image selection weakens the link between intermediate-age stars and recent major mergers in IllustrisTNG</p>
+        <ul class="entry-highlights">
+          <li>The study compares 565 views of 277 TNG100-1 galaxies and independently refits spectra for 371 MaNGA galaxies.</li>
+          <li>Changing only the merger label from history to image selection reduced the difference in the 1–3 Gyr stellar mass fraction from +5.79 to +1.18 percentage points. The paired change was −4.61 points (95% interval −7.46 to −1.89).</li>
+          <li>The observed difference was −11.04 points with pPXF. After balancing current activity, morphology and other properties, it narrowed to −1.91 points (−6.95 to +3.15).</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Draft PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyUnmixing" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/REPRODUCING.md" target="_blank" rel="noopener noreferrer">Reproduce</a>
+        </div>
+      </div>
+    </li>
+
     <li class="research-entry">
       <a class="research-thumb" href="https://github.com/iwasakida/SFHBranchDivergence/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
         <img src="{{ '/images/research/sfh_branch_divergence.png' | relative_url }}" alt="Systematic divergence between archaeological (all-branch) SFH and main progenitor branch SFH across stellar mass and ex-situ fraction" loading="lazy">
@@ -188,9 +208,29 @@ redirect_from:
 <div data-lang="ja" hidden>
   <p>銀河の分光・撮像観測データおよび宇宙論的シミュレーションに機械学習・統計モデリングを適用した研究をまとめています。各リポジトリから論文 PDF・再現コード・日英 README に直接アクセスできます。</p>
 
-  <h2>近年の論文・草稿 (2026)</h2>
+  <h2>近年の論文・草稿 (2026–2027)</h2>
 
   <ul class="entry-list">
+    <li class="research-entry" id="galaxy-unmixing-ja">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/galaxy_unmixing.png' | relative_url }}" alt="過去2 Gyrの大合体を経験した割合は、画像で選んだ合体後群で17.25%、対照群で4.24%。" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">画像から合体銀河を選ぶと、中間年齢の星と最近の大合体との関係が弱まる</p>
+        <ul class="entry-highlights">
+          <li>TNG100-1の277銀河・565投影で合体の判定基準を比較し、別途MaNGAの実銀河371件のスペクトルを再解析しました。</li>
+          <li>同じ投影で合体履歴から画像判定に切り替えると、1〜3 Gyrの星質量割合の群間差は+5.79から+1.18ポイントに縮小しました。変化は−4.61ポイント（95%区間 −7.46〜−1.89）です。</li>
+          <li>実銀河のpPXFによる群間差は−11.04ポイントでした。現在の星形成活動や形態などを揃えると−1.91ポイント（−6.95〜+3.15）となり、符号は確定できませんでした。</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">論文草稿 PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyUnmixing" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/README.ja.md" target="_blank" rel="noopener noreferrer">日本語 README</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/REPRODUCING.md" target="_blank" rel="noopener noreferrer">再現手順</a>
+        </div>
+      </div>
+    </li>
+
     <li class="research-entry">
       <a class="research-thumb" href="https://github.com/iwasakida/SFHBranchDivergence/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
         <img src="{{ '/images/research/sfh_branch_divergence.png' | relative_url }}" alt="恒星質量帯別・ex-situ 率別の考古学的 SFH と主枝 SFH の乖離および若返り汚染" loading="lazy">
