@@ -22,6 +22,10 @@ redirect_from:
   <ul class="updates-list">
     <li>
       <span class="update-date">2027/01</span>
+      <span>Shared a <a href="/research/#radial-histories">MaNGA draft</a> comparing stellar populations across 1,930 galaxies and testing when two spectral fits agree on a radial trend.</span>
+    </li>
+    <li>
+      <span class="update-date">2027/01</span>
       <span>Shared the <a href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">GalaxyUnmixing draft</a> on how image selection changes the link between stellar ages and recent major mergers in IllustrisTNG and MaNGA.</span>
     </li>
     <li>
@@ -79,6 +83,10 @@ redirect_from:
   <h2>更新情報</h2>
 
   <ul class="updates-list">
+    <li>
+      <span class="update-date">2027/01</span>
+      <span>1,930銀河の内外で恒星の年齢分布を比べ、2モデルの一致を模擬分光で検証した<a href="/research/?lang=ja#radial-histories-ja">MaNGA研究の草稿</a>を公開しました。</span>
+    </li>
     <li>
       <span class="update-date">2027/01</span>
       <span>銀河の合体履歴と画像判定の違いをIllustrisTNGとMaNGAで調べた<a href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">GalaxyUnmixingの論文草稿</a>を公開しました。</span>

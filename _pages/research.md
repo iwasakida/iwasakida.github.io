@@ -15,6 +15,25 @@ redirect_from:
   <h2>Recent Manuscripts &amp; Drafts (2026–2027)</h2>
 
   <ul class="entry-list">
+    <li class="research-entry" id="radial-histories">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/radial-histories/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/radial_histories.png' | relative_url }}" alt="Radial mass fraction contrasts from MILES and MaStar under three spatial weights" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">An outer excess of intermediate-age stars in MaNGA and the limits of agreement between spectral fits</p>
+        <ul class="entry-highlights">
+          <li>In 1,066 of 1,930 MaNGA galaxies, both stellar models and all three weights give a higher outer mass fraction in stars aged over 0.1 to 1 Gyr (55.2%, 95% interval 52.9–57.4%).</li>
+          <li>Of 3,090 simulated pairs with a nonzero contrast, two FIREFLY fits agreed on 1,789 directions. Of these, 60.3% were correct (57.7–62.9%).</li>
+          <li>The fits also assigned the same direction to 55.3% of 770 pairs with no true difference. Agreement alone cannot establish where an individual galaxy grew.</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/radial-histories/manuscript.pdf" target="_blank" rel="noopener noreferrer">Draft PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/radial-histories/README.md" target="_blank" rel="noopener noreferrer">Reproduce</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/runs/scale-v1/sfh_controls/scores.csv" target="_blank" rel="noopener noreferrer">Results CSV</a>
+        </div>
+      </div>
+    </li>
     <li class="research-entry" id="galaxy-unmixing">
       <a class="research-thumb" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
         <img src="{{ '/images/research/galaxy_unmixing.png' | relative_url }}" alt="Recent major mergers account for 17.25% of image post-merger views and 4.24% of control views." loading="lazy">
@@ -118,9 +137,9 @@ redirect_from:
       <div>
         <p class="entry-title">Beyond the Hubble Sequence: Shared and Private Multimodal Representations of 273,000 DESI DR1 BGS and Legacy Surveys DR9 Galaxies</p>
         <ul class="entry-highlights">
-          <li><strong>Data:</strong> 273,200 paired DESI DR1 BGS spectra and DR9 <em>grz</em> linear cutouts (sky-disjoint HEALPix split; 929 frozen test) + 149 external MaNGA DR17 IFU galaxies.</li>
-          <li><strong>Method:</strong> Physics-informed 12D <code>SharedPrivateNetV2</code> factorizing shared (4D), image-private (4D), and spectrum-private (4D) continuous coordinates without hyperspherical norm collapse.</li>
-          <li><strong>Key Findings:</strong> Beats 44D concatenation on age, sSFR, dust, and <em>D</em><sub>n</sub>4000; 47.2%/47.0% test Recall@10; image-only transfer to spectra reaches <em>R</em>² = 0.933; continuous manifold (2NN dim 8.22) with clean morphological disentanglement.</li>
+          <li>We paired 273,200 DESI DR1 spectra with Legacy Surveys DR9 images and learned 12 shared and modality-specific coordinates.</li>
+          <li>On 921 held-out queries, top-ten retrieval reached 47.2% and 47.0% in opposite directions. Direct concatenation gave lower stellar-mass error on the 172 test galaxies with mass labels.</li>
+          <li>Of the original 149 MaNGA galaxies, 131 contributed to spectral pretraining. The expanded validation uses 2,126 new galaxies with no representation-training overlap.</li>
         </ul>
         <div class="entry-links">
           <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
@@ -211,6 +230,25 @@ redirect_from:
   <h2>近年の論文・草稿 (2026–2027)</h2>
 
   <ul class="entry-list">
+    <li class="research-entry" id="radial-histories-ja">
+      <a class="research-thumb" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/radial-histories/manuscript.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/images/research/radial_histories.png' | relative_url }}" alt="銀河の内外差を二つのモデルと三つの重みで比較" loading="lazy">
+      </a>
+      <div>
+        <p class="entry-title">MaNGA銀河の外側で大きい中間年齢星の質量寄与と、分光モデルの一致から分かること</p>
+        <ul class="entry-highlights">
+          <li>観測した1,930銀河のうち、1,066件（55.2%、95%区間52.9〜57.4%）で、2モデルと3種類の重みの全条件で1億年超〜10億年の星の質量寄与が外側で大きくなりました。</li>
+          <li>真の内外差がある模擬3,090組で、2モデルが一致した1,789組の正答率は60.3%（57.7〜62.9%）でした。</li>
+          <li>真の差がゼロの770組でも55.3%が同じ方向を示しました。個々の銀河の成長方向を確定するには、別の制約が必要です。</li>
+        </ul>
+        <div class="entry-links">
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/radial-histories/manuscript.pdf" target="_blank" rel="noopener noreferrer">草稿PDF</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/radial-histories/README.ja.md" target="_blank" rel="noopener noreferrer">再現手順</a>
+          <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/runs/scale-v1/sfh_controls/REPORT.md" target="_blank" rel="noopener noreferrer">日本語の結果</a>
+        </div>
+      </div>
+    </li>
     <li class="research-entry" id="galaxy-unmixing-ja">
       <a class="research-thumb" href="https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">
         <img src="{{ '/images/research/galaxy_unmixing.png' | relative_url }}" alt="過去2 Gyrの大合体を経験した割合は、画像で選んだ合体後群で17.25%、対照群で4.24%。" loading="lazy">
@@ -314,9 +352,9 @@ redirect_from:
       <div>
         <p class="entry-title">ハッブル系列を超えて：27.3 万天体の DESI DR1 BGS 分光と Legacy Surveys DR9 画像の共有・固有マルチモーダル表現</p>
         <ul class="entry-highlights">
-          <li><strong>使用データ：</strong>DESI DR1 BGS 分光 × DR9 <em>grz</em> 線形画像 273,200 銀河（空域非重複 HEALPix 分割・凍結テスト 929）＋外部 MaNGA DR17 IFU 149 銀河。</li>
-          <li><strong>手法：</strong>共有（4D）・画像固有（4D）・分光固有（4D）の無制約連続座標へ分解する <code>SharedPrivateNetV2</code> を構築。</li>
-          <li><strong>主な成果：</strong>12 次元表現が 44 次元単純連結を年齢・sSFR・ダスト・D<sub>n</sub>4000 で有意に上回り、凍結テスト Recall@10 47.2%/47.0%、画像単独から分光共有座標への転移 R² = 0.933、連続多様体（固有次元 8.22）と形態分離を実証。</li>
+          <li>DESI DR1とLegacy Surveys DR9の273,200銀河から、画像と分光に共通する情報とそれぞれに固有の情報を12座標で表現しました。</li>
+          <li>凍結テストの検索対象921件で、双方向の上位10件に正解が入る割合は47.2%と47.0%でした。恒星質量のテスト172件では単純連結の誤差が最小でした。</li>
+          <li>当初のMaNGA標本149件中131件は分光モデルの事前学習と重複しました。追加検証では重複のない2,126件を使いました。</li>
         </ul>
         <div class="entry-links">
           <a class="btn-link" href="https://github.com/iwasakida/GalaxyPhysicalTaxonomy/blob/main/paper/manuscript.pdf" target="_blank" rel="noopener noreferrer">論文 PDF</a>
